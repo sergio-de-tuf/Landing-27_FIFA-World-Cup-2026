@@ -9,3 +9,10 @@ const swiper = new Swiper(".swiper", {
     prevEl: ".slider-button-prev",
   },
 });
+
+const menuBtn = document.querySelector(".menu__btn");
+const menuList = document.querySelector(".menu__list");
+menuBtn.addEventListener("click", () => {
+  menuList.classList.toggle("menu__open");
+  menuBtn.classList.toggle("btn__menu-open");
+});

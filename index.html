@@ -25,6 +25,11 @@
           <img src="images/logo.svg" alt="logo" />
         </a>
         <nav class="menu">
+          <buton class="menu__btn">
+            <span class="top"></span>
+            <span class="mid"></span>
+            <span class="bot"></span>
+          </buton>
           <ul class="menu__list">
             <li class="menu__item">
               <a href="#" class="menu__link">Home</a>
@@ -154,21 +159,24 @@
         </div>
       </section>
       <section class="atmosphere">
-        <div class="atmosphere__box">
-          <h2 class="atmosphere__title">Feel The Stadium Atmosphere</h2>
-          <p class="atmosphere__text">
-            The loud stands, the tension of the final moments, and the energy of
-            thousands of fans create an unforgettable atmosphere that cannot be
-            replicated outside the stadium.
-          </p>
-        </div>
         <div class="container">
-          <ul class="atmosphere__list">
-            <li class="atmosphere__item">Live Match Updates</li>
-            <li class="atmosphere__item">Fan Community</li>
-            <li class="atmosphere__item">Match Statistics</li>
-            <li class="atmosphere__item">HD Highlights</li>
-          </ul>
+          <div class="atmosphere__inner">
+            <div class="atmosphere__box">
+              <h2 class="atmosphere__title">Feel The Stadium Atmosphere</h2>
+              <p class="atmosphere__text">
+                The loud stands, the tension of the final moments, and the
+                energy of thousands of fans create an unforgettable atmosphere
+                that cannot be replicated outside the stadium.
+              </p>
+            </div>
+
+            <ul class="atmosphere__list">
+              <li class="atmosphere__item">Live Match Updates</li>
+              <li class="atmosphere__item">Fan Community</li>
+              <li class="atmosphere__item">Match Statistics</li>
+              <li class="atmosphere__item">HD Highlights</li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -259,7 +267,6 @@
               </div>
             </div>
             <div class="swiper-pagination"></div>
-            <!-- кнопки -->
             <div class="slider-btn slider-button-prev">
               <svg
                 width="20"
